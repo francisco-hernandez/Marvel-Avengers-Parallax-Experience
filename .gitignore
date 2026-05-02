@@ -1,0 +1,17 @@
+# Artifacts
+*.md
+!README.md
+task.md
+implementation_plan.md
+ux_audit.md
+walkthrough.md
+
+# Design files
+*.pen
+
+# Folders to ignore
+.git/
+.gemini/
+node_modules/
+dist/
+build/

@@ -1,0 +1,204 @@
+:root {
+    --marvel-red: #ed1d24;
+    --iron-gold: #ffd700;
+    --cap-blue: #0088ff;
+    --dark-bg: #050505;
+    --text-white: #ffffff;
+    --font-heading: 'Bebas Neue', cursive;
+    --font-body: 'Inter', sans-serif;
+}
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-white);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+/* Progress Bar */
+.progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: var(--marvel-red);
+    z-index: 2000;
+}
+
+/* Navbar */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 5%;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+}
+
+.nav-logo {
+    height: 30px;
+    opacity: 0.8;
+}
+
+/* Hero Intro */
+.hero-intro {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-main-content {
+    text-align: center;
+    z-index: 10;
+}
+
+.main-logo {
+    width: clamp(250px, 50vw, 600px);
+    filter: drop-shadow(0 0 30px rgba(237, 29, 36, 0.4));
+}
+
+.scroll-indicator {
+    margin-top: 40px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    opacity: 0.6;
+}
+
+.mouse {
+    width: 2px;
+    height: 40px;
+    background: white;
+    margin: 10px auto;
+    position: relative;
+    animation: scrollMove 2s infinite;
+}
+
+@keyframes scrollMove {
+    0% { transform: scaleY(0); transform-origin: top; }
+    50% { transform: scaleY(1); transform-origin: top; }
+    50.1% { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+}
+
+/* Stage System (The Stage stays pinned while content animates) */
+.stage {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+}
+
+.villains-container {
+    display: flex;
+    gap: 5vw;
+    align-items: center;
+}
+
+.villain {
+    text-align: center;
+    transform: translateY(100px);
+    opacity: 0;
+}
+
+.villain img {
+    height: clamp(200px, 40vh, 500px);
+    object-fit: contain;
+    filter: grayscale(1) brightness(0.5);
+    transition: filter 0.5s;
+}
+
+.villain h3 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    margin-top: 20px;
+}
+
+/* Hero Stage */
+.title-wrapper {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    width: 100%;
+    text-align: center;
+}
+
+.hero-name {
+    font-family: var(--font-heading);
+    font-size: clamp(5rem, 20vw, 15rem);
+    line-height: 0.8;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255,255,255,0.2);
+    display: flex;
+    justify-content: center;
+    gap: 0.1em;
+}
+
+.char {
+    display: inline-block;
+    will-change: transform, opacity;
+}
+
+.hero-character-wrapper {
+    position: relative;
+    z-index: 3;
+    height: 80vh;
+}
+
+.character-img {
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 0 50px rgba(0,0,0,0.8));
+    will-change: transform;
+}
+
+/* Theme Colors for Hero Stages */
+.ironman-stage .hero-name { -webkit-text-stroke: 2px var(--iron-gold); }
+.cap-stage .hero-name { -webkit-text-stroke: 2px var(--cap-blue); }
+
+/* Final Stage */
+.final-stage {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.final-logo {
+    width: 60%;
+    filter: drop-shadow(0 0 50px var(--marvel-red));
+}
+
+.tagline {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    letter-spacing: 10px;
+    margin-top: 40px;
+    opacity: 0.5;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .villains-container { flex-direction: column; }
+    .hero-name { font-size: 15vw; }
+}

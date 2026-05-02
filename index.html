@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvel Avengers | Premium UX Experience</title>
+    
+    <!-- Fonts: Bebas Neue for Marvel titles, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Custom Scrollbar/Progress -->
+    <div class="progress-bar"></div>
+
+    <header class="navbar">
+        <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/marvel-logo.png" alt="Marvel Logo" class="nav-logo">
+    </header>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- 1. Hero Intro Section -->
+            <section class="hero-intro">
+                <div class="hero-bg-layers">
+                    <div class="bg-layer clouds"></div>
+                </div>
+                <div class="hero-main-content">
+                    <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/marvel-logo.png" alt="Marvel Studios" class="main-logo">
+                    <div class="scroll-indicator">
+                        <span>SCROLL</span>
+                        <div class="mouse"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Villains Stage (Pinned) -->
+            <section class="stage villains-stage">
+                <div class="villains-container">
+                    <div class="villain ultron">
+                        <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/ultron.png" alt="Ultron">
+                        <h3>ULTRON</h3>
+                    </div>
+                    <div class="villain loki">
+                        <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/loki.png" alt="Loki">
+                        <h3>LOKI</h3>
+                    </div>
+                    <div class="villain thanos">
+                        <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/thanos.png" alt="Thanos">
+                        <h3>THANOS</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Iron Man Stage (Pinned) -->
+            <section class="stage hero-stage ironman-stage" id="ironman">
+                <div class="title-wrapper">
+                    <h2 class="hero-name" aria-label="IRON MAN">
+                        <span class="char">I</span>
+                        <span class="char">R</span>
+                        <span class="char">O</span>
+                        <span class="char">N</span>
+                        <span class="char">&nbsp;</span>
+                        <span class="char">M</span>
+                        <span class="char">A</span>
+                        <span class="char">N</span>
+                    </h2>
+                </div>
+                <div class="hero-character-wrapper">
+                    <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/ironman-01.png" alt="Iron Man" class="character-img">
+                </div>
+            </section>
+
+            <!-- 4. Captain America Stage (Pinned) -->
+            <section class="stage hero-stage cap-stage" id="captain">
+                <div class="title-wrapper">
+                    <h2 class="hero-name" aria-label="CAPTAIN AMERICA">
+                        <span class="char">C</span>
+                        <span class="char">A</span>
+                        <span class="char">P</span>
+                        <span class="char">T</span>
+                        <span class="char">A</span>
+                        <span class="char">I</span>
+                        <span class="char">N</span>
+                    </h2>
+                </div>
+                <div class="hero-character-wrapper">
+                    <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/capitanamerica02.png" alt="Captain America" class="character-img">
+                </div>
+            </section>
+
+            <!-- 5. Final Assembly -->
+            <section class="final-stage">
+                <img src="https://raw.githubusercontent.com/marcosrivasr/sitio-web-parallax/master/img/avengers-logo.png" alt="Avengers Assemble" class="final-logo">
+                <p class="tagline">ASSEMBLING THE FUTURE</p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
